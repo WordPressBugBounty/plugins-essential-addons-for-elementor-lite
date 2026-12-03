@@ -66,7 +66,7 @@ msgid "of"
 msgstr ""
 
 #. translators: 1: Essential Addons Pro version, 2: opening link tag, 3: closing link tag
-#: ../includes/Classes/Bootstrap.php:467
+#: ../includes/Classes/Bootstrap.php:470
 msgid "Essential Addons Pro %1$s cannot check for updates automatically. Download the latest version from %2$syour WPDeveloper account%3$s and upload it to update."
 msgstr ""
 
@@ -82,124 +82,124 @@ msgstr ""
 msgid "Choisir un Point Relais®"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:410, ../includes/Elements/Adv_Accordion.php:952, ../includes/Elements/Adv_Tabs.php:834, ../includes/Elements/Contact_Form_7.php:277, ../includes/Elements/Content_Ticker.php:316, ../includes/Elements/Countdown.php:595, ../includes/Elements/Creative_Button.php:247, ../includes/Elements/Cta_Box.php:815, ../includes/Elements/Data_Table.php:539, ../includes/Elements/Dual_Color_Header.php:384, ../includes/Elements/Fancy_Text.php:292, ../includes/Elements/Filterable_Gallery.php:1756, ../includes/Elements/Flip_Box.php:896, ../includes/Elements/Info_Box.php:725, ../includes/Elements/Login_Register.php:2625, ../includes/Elements/Pricing_Table.php:823, ../includes/Elements/Progress_Bar.php:324, ../includes/Elements/Team_Member.php:444, ../includes/Elements/Testimonial.php:316, ../includes/Elements/Tooltip.php:536, ../includes/Elements/Twitter_Feed.php:592, ../includes/Elements/WeForms.php:114
+#: ../includes/Classes/Helper.php:424, ../includes/Elements/Adv_Accordion.php:952, ../includes/Elements/Adv_Tabs.php:834, ../includes/Elements/Contact_Form_7.php:277, ../includes/Elements/Content_Ticker.php:316, ../includes/Elements/Countdown.php:595, ../includes/Elements/Creative_Button.php:247, ../includes/Elements/Cta_Box.php:815, ../includes/Elements/Data_Table.php:539, ../includes/Elements/Dual_Color_Header.php:384, ../includes/Elements/Fancy_Text.php:292, ../includes/Elements/Filterable_Gallery.php:1756, ../includes/Elements/Flip_Box.php:896, ../includes/Elements/Info_Box.php:725, ../includes/Elements/Login_Register.php:2625, ../includes/Elements/Pricing_Table.php:823, ../includes/Elements/Progress_Bar.php:324, ../includes/Elements/Team_Member.php:444, ../includes/Elements/Testimonial.php:316, ../includes/Elements/Tooltip.php:536, ../includes/Elements/Twitter_Feed.php:592, ../includes/Elements/WeForms.php:114
 msgid "Go Premium for More Features"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:417, ../includes/Elements/Adv_Accordion.php:959, ../includes/Elements/Adv_Tabs.php:841, ../includes/Elements/Contact_Form_7.php:284, ../includes/Elements/Content_Ticker.php:323, ../includes/Elements/Countdown.php:602, ../includes/Elements/Creative_Button.php:254, ../includes/Elements/Cta_Box.php:822, ../includes/Elements/Data_Table.php:546, ../includes/Elements/Dual_Color_Header.php:391, ../includes/Elements/Fancy_Text.php:299, ../includes/Elements/Filterable_Gallery.php:1763, ../includes/Elements/Flip_Box.php:903, ../includes/Elements/Info_Box.php:732, ../includes/Elements/Login_Register.php:2632, ../includes/Elements/Pricing_Table.php:830, ../includes/Elements/Progress_Bar.php:331, ../includes/Elements/Team_Member.php:451, ../includes/Elements/Testimonial.php:323, ../includes/Elements/Tooltip.php:543, ../includes/Elements/Twitter_Feed.php:599, ../includes/Elements/WeForms.php:121
+#: ../includes/Classes/Helper.php:431, ../includes/Elements/Adv_Accordion.php:959, ../includes/Elements/Adv_Tabs.php:841, ../includes/Elements/Contact_Form_7.php:284, ../includes/Elements/Content_Ticker.php:323, ../includes/Elements/Countdown.php:602, ../includes/Elements/Creative_Button.php:254, ../includes/Elements/Cta_Box.php:822, ../includes/Elements/Data_Table.php:546, ../includes/Elements/Dual_Color_Header.php:391, ../includes/Elements/Fancy_Text.php:299, ../includes/Elements/Filterable_Gallery.php:1763, ../includes/Elements/Flip_Box.php:903, ../includes/Elements/Info_Box.php:732, ../includes/Elements/Login_Register.php:2632, ../includes/Elements/Pricing_Table.php:830, ../includes/Elements/Progress_Bar.php:331, ../includes/Elements/Team_Member.php:451, ../includes/Elements/Testimonial.php:323, ../includes/Elements/Tooltip.php:543, ../includes/Elements/Twitter_Feed.php:599, ../includes/Elements/WeForms.php:121
 msgid "Unlock more possibilities"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:476
+#: ../includes/Classes/Helper.php:490
 msgid "Post ID"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:477
+#: ../includes/Classes/Helper.php:491
 msgid "Post Author"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:478, ../includes/Controls/Select2.php:30, ../includes/Elements/Betterdocs_Category_Box.php:632, ../includes/Elements/Betterdocs_Category_Box.php:671, ../includes/Elements/Betterdocs_Category_Grid.php:595, ../includes/Elements/Betterdocs_Category_Grid.php:1152, ../includes/Elements/Caldera_Forms.php:122, ../includes/Elements/Caldera_Forms.php:265, ../includes/Elements/Contact_Form_7.php:164, ../includes/Elements/Contact_Form_7.php:475, ../includes/Elements/Cta_Box.php:340, ../includes/Elements/Cta_Box.php:357, ../includes/Elements/Cta_Box.php:360, ../includes/Elements/Cta_Box.php:1021, ../includes/Elements/Dual_Color_Header.php:143, ../includes/Elements/Dual_Color_Header.php:198, ../includes/Elements/Dual_Color_Header.php:201, ../includes/Elements/Dual_Color_Header.php:633, ../includes/Elements/Event_Calendar.php:179, ../includes/Elements/Event_Calendar.php:1311, ../includes/Elements/Event_Calendar.php:1327, ../includes/Elements/Event_Calendar.php:1328, ../includes/Elements/Event_Calendar.php:2545, ../includes/Elements/Event_Calendar.php:3259, ../includes/Elements/Feature_List.php:136, ../includes/Elements/Feature_List.php:505, ../includes/Elements/Feature_List.php:507, ../includes/Elements/Feature_List.php:1162, ../includes/Elements/Flip_Box.php:816, ../includes/Elements/FluentForm.php:163, ../includes/Elements/FluentForm.php:299, ../includes/Elements/Formstack.php:213, ../includes/Elements/Formstack.php:487, ../includes/Elements/GravityForms.php:170, ../includes/Elements/GravityForms.php:200, ../includes/Elements/GravityForms.php:523, ../includes/Elements/GravityForms.php:603, ../includes/Elements/Image_Accordion.php:161, ../includes/Elements/Image_Accordion.php:535, ../includes/Elements/Image_Accordion.php:841, ../includes/Elements/Info_Box.php:291, ../includes/Elements/Info_Box.php:1748, ../includes/Elements/Interactive_Circle.php:572, ../includes/Elements/Login_Register.php:4259, ../includes/Elements/Login_Register.php:5749, ../includes/Elements/Mega_Menu_Products.php:367, ../includes/Elements/Mega_Menu_Products.php:498, ../includes/Elements/NFT_Gallery.php:440, ../includes/Elements/NFT_Gallery.php:1250, ../includes/Elements/NinjaForms.php:127, ../includes/Elements/NinjaForms.php:143, ../includes/Elements/NinjaForms.php:450, ../includes/Elements/Post_Grid.php:254, ../includes/Elements/Post_Grid.php:897, ../includes/Elements/Post_Grid.php:1336, ../includes/Elements/Post_Timeline.php:299, ../includes/Elements/Pricing_Table.php:158, ../includes/Elements/Product_Grid.php:3149, ../includes/Elements/Progress_Bar.php:131, ../includes/Elements/Progress_Bar.php:791, ../includes/Elements/Woo_Cart.php:209, ../includes/Elements/Woo_Cart.php:473, ../includes/Elements/Woo_Cart.php:607, ../includes/Elements/Woo_Cart.php:681, ../includes/Elements/Woo_Cart.php:762, ../includes/Elements/Woo_Checkout.php:400, ../includes/Elements/Woo_Checkout.php:525, ../includes/Elements/Woo_Checkout.php:699, ../includes/Elements/Woo_Checkout.php:711, ../includes/Elements/Woo_Checkout.php:799, ../includes/Elements/Woo_Product_Carousel.php:259, ../includes/Elements/Woo_Product_Carousel.php:2059, ../includes/Elements/Woo_Product_Gallery.php:2229, ../includes/Elements/Woo_Product_List.php:349, ../includes/Elements/Woo_Product_List.php:894, ../includes/Elements/Woo_Product_List.php:1712, ../includes/Elements/Woo_Product_List.php:2394, ../includes/Elements/Woo_Product_List.php:3060, ../includes/Elements/Woo_Product_Tabs.php:107, ../includes/Elements/Woo_Product_Title.php:280, ../includes/Elements/WpForms.php:128, ../includes/Elements/WpForms.php:158, ../includes/Elements/WpForms.php:425, ../includes/Extensions/Table_of_Content.php:129, ../includes/Traits/Woo_Product_Comparable.php:64, ../includes/Traits/Woo_Product_Comparable.php:98, ../includes/Traits/Woo_Product_Comparable.php:1107, ../includes/Traits/Woo_Product_Comparable.php:1226, ../includes/Theme_Builder/Admin/Admin.php:640, ../includes/Theme_Builder/Admin/Templates_List_Table.php:129
+#: ../includes/Classes/Helper.php:492, ../includes/Controls/Select2.php:30, ../includes/Elements/Betterdocs_Category_Box.php:632, ../includes/Elements/Betterdocs_Category_Box.php:671, ../includes/Elements/Betterdocs_Category_Grid.php:595, ../includes/Elements/Betterdocs_Category_Grid.php:1152, ../includes/Elements/Caldera_Forms.php:122, ../includes/Elements/Caldera_Forms.php:265, ../includes/Elements/Contact_Form_7.php:164, ../includes/Elements/Contact_Form_7.php:475, ../includes/Elements/Cta_Box.php:340, ../includes/Elements/Cta_Box.php:357, ../includes/Elements/Cta_Box.php:360, ../includes/Elements/Cta_Box.php:1021, ../includes/Elements/Dual_Color_Header.php:143, ../includes/Elements/Dual_Color_Header.php:198, ../includes/Elements/Dual_Color_Header.php:201, ../includes/Elements/Dual_Color_Header.php:633, ../includes/Elements/Event_Calendar.php:179, ../includes/Elements/Event_Calendar.php:1311, ../includes/Elements/Event_Calendar.php:1327, ../includes/Elements/Event_Calendar.php:1328, ../includes/Elements/Event_Calendar.php:2545, ../includes/Elements/Event_Calendar.php:3259, ../includes/Elements/Feature_List.php:136, ../includes/Elements/Feature_List.php:505, ../includes/Elements/Feature_List.php:507, ../includes/Elements/Feature_List.php:1162, ../includes/Elements/Flip_Box.php:816, ../includes/Elements/FluentForm.php:163, ../includes/Elements/FluentForm.php:299, ../includes/Elements/Formstack.php:213, ../includes/Elements/Formstack.php:487, ../includes/Elements/GravityForms.php:170, ../includes/Elements/GravityForms.php:200, ../includes/Elements/GravityForms.php:523, ../includes/Elements/GravityForms.php:603, ../includes/Elements/Image_Accordion.php:161, ../includes/Elements/Image_Accordion.php:535, ../includes/Elements/Image_Accordion.php:841, ../includes/Elements/Info_Box.php:291, ../includes/Elements/Info_Box.php:1748, ../includes/Elements/Interactive_Circle.php:572, ../includes/Elements/Login_Register.php:4259, ../includes/Elements/Login_Register.php:5749, ../includes/Elements/Mega_Menu_Products.php:367, ../includes/Elements/Mega_Menu_Products.php:498, ../includes/Elements/NFT_Gallery.php:440, ../includes/Elements/NFT_Gallery.php:1250, ../includes/Elements/NinjaForms.php:127, ../includes/Elements/NinjaForms.php:143, ../includes/Elements/NinjaForms.php:450, ../includes/Elements/Post_Grid.php:254, ../includes/Elements/Post_Grid.php:897, ../includes/Elements/Post_Grid.php:1336, ../includes/Elements/Post_Timeline.php:299, ../includes/Elements/Pricing_Table.php:158, ../includes/Elements/Product_Grid.php:3149, ../includes/Elements/Progress_Bar.php:131, ../includes/Elements/Progress_Bar.php:791, ../includes/Elements/Woo_Cart.php:209, ../includes/Elements/Woo_Cart.php:473, ../includes/Elements/Woo_Cart.php:607, ../includes/Elements/Woo_Cart.php:681, ../includes/Elements/Woo_Cart.php:762, ../includes/Elements/Woo_Checkout.php:400, ../includes/Elements/Woo_Checkout.php:525, ../includes/Elements/Woo_Checkout.php:699, ../includes/Elements/Woo_Checkout.php:711, ../includes/Elements/Woo_Checkout.php:799, ../includes/Elements/Woo_Product_Carousel.php:259, ../includes/Elements/Woo_Product_Carousel.php:2059, ../includes/Elements/Woo_Product_Gallery.php:2229, ../includes/Elements/Woo_Product_List.php:349, ../includes/Elements/Woo_Product_List.php:894, ../includes/Elements/Woo_Product_List.php:1712, ../includes/Elements/Woo_Product_List.php:2394, ../includes/Elements/Woo_Product_List.php:3060, ../includes/Elements/Woo_Product_Tabs.php:107, ../includes/Elements/Woo_Product_Title.php:280, ../includes/Elements/WpForms.php:128, ../includes/Elements/WpForms.php:158, ../includes/Elements/WpForms.php:425, ../includes/Extensions/Table_of_Content.php:129, ../includes/Traits/Woo_Product_Comparable.php:64, ../includes/Traits/Woo_Product_Comparable.php:98, ../includes/Traits/Woo_Product_Comparable.php:1107, ../includes/Traits/Woo_Product_Comparable.php:1226, ../includes/Theme_Builder/Admin/Admin.php:640, ../includes/Theme_Builder/Admin/Templates_List_Table.php:129
 msgid "Title"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:479, ../includes/Elements/Event_Calendar.php:1466, ../includes/Elements/Event_Calendar.php:1482, ../includes/Elements/Event_Calendar.php:1483, ../includes/Elements/Event_Calendar.php:2901, ../includes/Elements/Event_Calendar.php:3287, ../includes/Elements/Facebook_Feed.php:1000, ../includes/Elements/Post_Grid.php:674, ../includes/Elements/Product_Grid.php:149, ../includes/Elements/Woo_Product_Carousel.php:137, ../includes/Elements/Woo_Product_Gallery.php:119, ../includes/Elements/Woo_Product_List.php:151, ../includes/Traits/Controls.php:310, ../includes/Theme_Builder/Admin/Admin.php:642, ../includes/Theme_Builder/Admin/Templates_List_Table.php:134
+#: ../includes/Classes/Helper.php:493, ../includes/Elements/Event_Calendar.php:1466, ../includes/Elements/Event_Calendar.php:1482, ../includes/Elements/Event_Calendar.php:1483, ../includes/Elements/Event_Calendar.php:2901, ../includes/Elements/Event_Calendar.php:3287, ../includes/Elements/Facebook_Feed.php:1000, ../includes/Elements/Post_Grid.php:674, ../includes/Elements/Product_Grid.php:149, ../includes/Elements/Woo_Product_Carousel.php:137, ../includes/Elements/Woo_Product_Gallery.php:119, ../includes/Elements/Woo_Product_List.php:151, ../includes/Traits/Controls.php:310, ../includes/Theme_Builder/Admin/Admin.php:642, ../includes/Theme_Builder/Admin/Templates_List_Table.php:134
 msgid "Date"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:480, ../includes/Elements/Product_Grid.php:150, ../includes/Elements/Woo_Product_Carousel.php:138, ../includes/Elements/Woo_Product_Gallery.php:120, ../includes/Elements/Woo_Product_List.php:152
+#: ../includes/Classes/Helper.php:494, ../includes/Elements/Product_Grid.php:150, ../includes/Elements/Woo_Product_Carousel.php:138, ../includes/Elements/Woo_Product_Gallery.php:120, ../includes/Elements/Woo_Product_List.php:152
 msgid "Last Modified Date"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:481, ../includes/Elements/Product_Grid.php:151, ../includes/Elements/Woo_Product_Carousel.php:139, ../includes/Elements/Woo_Product_Gallery.php:121, ../includes/Elements/Woo_Product_List.php:153
+#: ../includes/Classes/Helper.php:495, ../includes/Elements/Product_Grid.php:151, ../includes/Elements/Woo_Product_Carousel.php:139, ../includes/Elements/Woo_Product_Gallery.php:121, ../includes/Elements/Woo_Product_List.php:153
 msgid "Parent Id"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:482, ../includes/Elements/Product_Grid.php:152, ../includes/Elements/Woo_Product_Carousel.php:140, ../includes/Elements/Woo_Product_Gallery.php:122, ../includes/Elements/Woo_Product_List.php:154
+#: ../includes/Classes/Helper.php:496, ../includes/Elements/Product_Grid.php:152, ../includes/Elements/Woo_Product_Carousel.php:140, ../includes/Elements/Woo_Product_Gallery.php:122, ../includes/Elements/Woo_Product_List.php:154
 msgid "Random"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:483
+#: ../includes/Classes/Helper.php:497
 msgid "Comment Count"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:484
+#: ../includes/Classes/Helper.php:498
 msgid "Most Viewed"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:485, ../includes/Elements/Product_Grid.php:153, ../includes/Elements/Woo_Product_Carousel.php:141, ../includes/Elements/Woo_Product_Gallery.php:123, ../includes/Elements/Woo_Product_List.php:155
+#: ../includes/Classes/Helper.php:499, ../includes/Elements/Product_Grid.php:153, ../includes/Elements/Woo_Product_Carousel.php:141, ../includes/Elements/Woo_Product_Gallery.php:123, ../includes/Elements/Woo_Product_List.php:155
 msgid "Menu Order"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:486
+#: ../includes/Classes/Helper.php:500
 msgid "Custom Field"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:654
+#: ../includes/Classes/Helper.php:668
 msgid "Select a Contact Form"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:660, ../includes/Classes/Helper.php:686, ../includes/Classes/Helper.php:713, ../includes/Classes/Helper.php:740, ../includes/Classes/Helper.php:765, ../includes/Classes/Helper.php:795, ../includes/Elements/FluentForm.php:93
+#: ../includes/Classes/Helper.php:674, ../includes/Classes/Helper.php:700, ../includes/Classes/Helper.php:727, ../includes/Classes/Helper.php:754, ../includes/Classes/Helper.php:779, ../includes/Classes/Helper.php:809, ../includes/Elements/FluentForm.php:93
 msgid "Create a Form First"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:680
+#: ../includes/Classes/Helper.php:694
 msgid "Select Gravity Form"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:708, ../includes/Elements/WeForms.php:99
+#: ../includes/Classes/Helper.php:722, ../includes/Elements/WeForms.php:99
 msgid "Select weForm"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:733
+#: ../includes/Classes/Helper.php:747
 msgid "Select Ninja Form"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:759
+#: ../includes/Classes/Helper.php:773
 msgid "Select Caldera Form"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:789
+#: ../includes/Classes/Helper.php:803
 msgid "Select a WPForm"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:1049
+#: ../includes/Classes/Helper.php:1063
 msgid "Drag & Drop"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:1050
+#: ../includes/Classes/Helper.php:1064
 msgid "CSV"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:1051, ../includes/Classes/WPDeveloper_Setup_Wizard.php:993, ../includes/Elements/FluentForm.php:30, ../includes/Traits/Admin.php:1297
+#: ../includes/Classes/Helper.php:1065, ../includes/Classes/WPDeveloper_Setup_Wizard.php:993, ../includes/Elements/FluentForm.php:30, ../includes/Traits/Admin.php:1297
 msgid "Fluent Forms"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:1052
+#: ../includes/Classes/Helper.php:1066
 msgid "FluentCart"
 msgstr ""
 
 #. translators: 1: Ninja Table title, 2: Ninja Tables data provider name, e.g. "Drag & Drop".
-#: ../includes/Classes/Helper.php:1078
+#: ../includes/Classes/Helper.php:1092
 msgid "%1$s (%2$s, not supported)"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:1509, ../includes/Elements/Product_Grid.php:1156, ../includes/Elements/Product_Grid.php:1204, ../includes/Elements/Woo_Product_Carousel.php:523, ../includes/Elements/Woo_Product_Carousel.php:634, ../includes/Elements/Woo_Product_List.php:1089, ../includes/Elements/Woo_Product_List.php:1140, ../includes/Elements/Woo_Product_List.php:3924, ../includes/Elements/Woo_Product_List.php:3925, ../includes/Elements/Woo_Product_List.php:3926, ../includes/Elements/Woo_Product_List.php:3927, ../includes/Elements/Woo_Product_List.php:3928, ../includes/Template/Woo-Product-Carousel/preset-1.php:75, ../includes/Template/Woo-Product-Carousel/preset-2.php:75, ../includes/Template/Woo-Product-Carousel/preset-3.php:73, ../includes/Template/Woo-Product-Carousel/preset-4.php:134
+#: ../includes/Classes/Helper.php:1523, ../includes/Elements/Product_Grid.php:1156, ../includes/Elements/Product_Grid.php:1204, ../includes/Elements/Woo_Product_Carousel.php:523, ../includes/Elements/Woo_Product_Carousel.php:634, ../includes/Elements/Woo_Product_List.php:1089, ../includes/Elements/Woo_Product_List.php:1140, ../includes/Elements/Woo_Product_List.php:3924, ../includes/Elements/Woo_Product_List.php:3925, ../includes/Elements/Woo_Product_List.php:3926, ../includes/Elements/Woo_Product_List.php:3927, ../includes/Elements/Woo_Product_List.php:3928, ../includes/Template/Woo-Product-Carousel/preset-1.php:75, ../includes/Template/Woo-Product-Carousel/preset-2.php:75, ../includes/Template/Woo-Product-Carousel/preset-3.php:73, ../includes/Template/Woo-Product-Carousel/preset-4.php:134
 msgid "Buy Now"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:2721, ../includes/Theme_Builder/Core/Post_Type.php:140
+#: ../includes/Classes/Helper.php:2735, ../includes/Theme_Builder/Core/Post_Type.php:140
 msgid "Edit Template"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:2951
+#: ../includes/Classes/Helper.php:2965
 msgid "<strong>Advanced Custom Fields (ACF)</strong> is not installed/activated on your site. Please install and activate <a href=\"plugin-install.php?s=advanced-custom-fields&tab=search&type=term\" target=\"_blank\">ACF</a> first."
 msgstr ""
 
-#: ../includes/Classes/Helper.php:2965
+#: ../includes/Classes/Helper.php:2979
 msgid "Select Repeater Field"
 msgstr ""
 
-#: ../includes/Classes/Helper.php:3005, ../includes/Elements/Advanced_Data_Table.php:329, ../includes/Elements/Product_Grid.php:686
+#: ../includes/Classes/Helper.php:3019, ../includes/Elements/Advanced_Data_Table.php:329, ../includes/Elements/Product_Grid.php:686
 msgid "Select"
 msgstr ""
 
@@ -265,6 +265,22 @@ msgstr ""
 
 #: ../includes/Classes/Plugin_Usage_Tracker.php:1067
 msgid "Just Deactivate"
+msgstr ""
+
+#: ../includes/Classes/Registration_Uploads.php:76, ../includes/Traits/Login_Registration.php:712
+msgid "Sorry, this file could not be uploaded. Please try again."
+msgstr ""
+
+#: ../includes/Classes/Registration_Uploads.php:87, ../includes/Classes/Registration_Uploads.php:362, ../includes/Classes/Registration_Uploads.php:387
+msgid "Registration upload"
+msgstr ""
+
+#: ../includes/Classes/Registration_Uploads.php:417
+msgid "Sorry, you are not allowed to view this file."
+msgstr ""
+
+#: ../includes/Classes/Registration_Uploads.php:432
+msgid "File not found."
 msgstr ""
 
 #: ../includes/Classes/ThinkRank_Promotion.php:448
@@ -1361,7 +1377,7 @@ msgstr ""
 msgid "Background Size"
 msgstr ""
 
-#: ../includes/Controls/EAEL_Background.php:586, ../includes/Controls/EAEL_Background.php:605, ../includes/Elements/Adv_Tabs.php:420, ../includes/Elements/Caldera_Forms.php:420, ../includes/Elements/Code_Snippet.php:211, ../includes/Elements/Contact_Form_7.php:334, ../includes/Elements/Contact_Form_7.php:844, ../includes/Elements/Countdown.php:100, ../includes/Elements/Creative_Button.php:280, ../includes/Elements/Cta_Box.php:212, ../includes/Elements/Cta_Box.php:1152, ../includes/Elements/Cta_Box.php:1693, ../includes/Elements/Dual_Color_Header.php:93, ../includes/Elements/Event_Calendar.php:1073, ../includes/Elements/Event_Calendar.php:1085, ../includes/Elements/Flip_Box.php:1051, ../includes/Elements/FluentForm.php:466, ../includes/Elements/Formstack.php:345, ../includes/Elements/GravityForms.php:360, ../includes/Elements/Login_Register.php:616, ../includes/Elements/Login_Register.php:1074, ../includes/Elements/Login_Register.php:1289, ../includes/Elements/Login_Register.php:1448, ../includes/Elements/Login_Register.php:3028, ../includes/Elements/Login_Register.php:3377, ../includes/Elements/Login_Register.php:3559, ../includes/Elements/Login_Register.php:3824, ../includes/Elements/Login_Register.php:3968, ../includes/Elements/Login_Register.php:4118, ../includes/Elements/Login_Register.php:4261, ../includes/Elements/Login_Register.php:4352, ../includes/Elements/Login_Register.php:4450, ../includes/Elements/Login_Register.php:4652, ../includes/Elements/Login_Register.php:4697, ../includes/Elements/Login_Register.php:4729, ../includes/Elements/Login_Register.php:5160, ../includes/Elements/Login_Register.php:5308, ../includes/Elements/Login_Register.php:5437, ../includes/Elements/Login_Register.php:5924, ../includes/Elements/Login_Register.php:6349, ../includes/Elements/NinjaForms.php:285, ../includes/Elements/Pricing_Table.php:91, ../includes/Elements/Pricing_Table.php:585, ../includes/Elements/Product_Grid.php:269, ../includes/Elements/Simple_Menu.php:428, ../includes/Elements/Simple_Menu.php:554, ../includes/Elements/Simple_Menu.php:916, ../includes/Elements/Simple_Menu.php:1364, ../includes/Elements/Sticky_Video.php:399, ../includes/Elements/Team_Member.php:559, ../includes/Elements/Testimonial.php:101, ../includes/Elements/Testimonial.php:293, ../includes/Elements/Testimonial.php:395, ../includes/Elements/TypeForm.php:204, ../includes/Elements/WeForms.php:165, ../includes/Elements/WeForms.php:635, ../includes/Elements/Woo_Checkout.php:130, ../includes/Elements/Woo_Product_Images.php:624, ../includes/Elements/WpForms.php:282, ../includes/Extensions/Hover_Effect.php:688, ../includes/Extensions/Hover_Effect.php:1331, ../includes/Extensions/Image_Masking.php:418, ../includes/Extensions/Image_Masking.php:469, ../includes/Traits/Controls.php:821, ../includes/Traits/Controls.php:2044, ../includes/Traits/Login_Registration.php:1880, ../includes/Traits/Woo_Product_Comparable.php:443, ../includes/Traits/Woo_Product_Comparable.php:557, ../includes/Traits/Woo_Product_Comparable.php:648, ../includes/Traits/Woo_Product_Comparable.php:717, ../includes/MegaMenu/Controls/Style_Controls.php:251, ../includes/Template/Betterdocs-Category-Box/Layout_Default.php:4, ../includes/Template/Betterdocs-Category-Grid/Layout_Default.php:4, ../includes/Template/Content-Ticker/default.php:4, ../includes/Template/Eicon-Woocommerce/default.php:3, ../includes/Template/Post-Grid/default.php:6, ../includes/Template/Post-Timeline/default.php:4, ../includes/Theme_Builder/Core/Post_Type.php:437
+#: ../includes/Controls/EAEL_Background.php:586, ../includes/Controls/EAEL_Background.php:605, ../includes/Elements/Adv_Tabs.php:420, ../includes/Elements/Caldera_Forms.php:420, ../includes/Elements/Code_Snippet.php:211, ../includes/Elements/Contact_Form_7.php:334, ../includes/Elements/Contact_Form_7.php:844, ../includes/Elements/Countdown.php:100, ../includes/Elements/Creative_Button.php:280, ../includes/Elements/Cta_Box.php:212, ../includes/Elements/Cta_Box.php:1152, ../includes/Elements/Cta_Box.php:1693, ../includes/Elements/Dual_Color_Header.php:93, ../includes/Elements/Event_Calendar.php:1073, ../includes/Elements/Event_Calendar.php:1085, ../includes/Elements/Flip_Box.php:1051, ../includes/Elements/FluentForm.php:466, ../includes/Elements/Formstack.php:345, ../includes/Elements/GravityForms.php:360, ../includes/Elements/Login_Register.php:616, ../includes/Elements/Login_Register.php:1074, ../includes/Elements/Login_Register.php:1289, ../includes/Elements/Login_Register.php:1448, ../includes/Elements/Login_Register.php:3028, ../includes/Elements/Login_Register.php:3377, ../includes/Elements/Login_Register.php:3559, ../includes/Elements/Login_Register.php:3824, ../includes/Elements/Login_Register.php:3968, ../includes/Elements/Login_Register.php:4118, ../includes/Elements/Login_Register.php:4261, ../includes/Elements/Login_Register.php:4352, ../includes/Elements/Login_Register.php:4450, ../includes/Elements/Login_Register.php:4652, ../includes/Elements/Login_Register.php:4697, ../includes/Elements/Login_Register.php:4729, ../includes/Elements/Login_Register.php:5160, ../includes/Elements/Login_Register.php:5308, ../includes/Elements/Login_Register.php:5437, ../includes/Elements/Login_Register.php:5924, ../includes/Elements/Login_Register.php:6349, ../includes/Elements/NinjaForms.php:285, ../includes/Elements/Pricing_Table.php:91, ../includes/Elements/Pricing_Table.php:585, ../includes/Elements/Product_Grid.php:269, ../includes/Elements/Simple_Menu.php:428, ../includes/Elements/Simple_Menu.php:554, ../includes/Elements/Simple_Menu.php:916, ../includes/Elements/Simple_Menu.php:1364, ../includes/Elements/Sticky_Video.php:399, ../includes/Elements/Team_Member.php:559, ../includes/Elements/Testimonial.php:101, ../includes/Elements/Testimonial.php:293, ../includes/Elements/Testimonial.php:395, ../includes/Elements/TypeForm.php:204, ../includes/Elements/WeForms.php:165, ../includes/Elements/WeForms.php:635, ../includes/Elements/Woo_Checkout.php:130, ../includes/Elements/Woo_Product_Images.php:624, ../includes/Elements/WpForms.php:282, ../includes/Extensions/Hover_Effect.php:688, ../includes/Extensions/Hover_Effect.php:1331, ../includes/Extensions/Image_Masking.php:418, ../includes/Extensions/Image_Masking.php:469, ../includes/Traits/Controls.php:821, ../includes/Traits/Controls.php:2044, ../includes/Traits/Login_Registration.php:1877, ../includes/Traits/Woo_Product_Comparable.php:443, ../includes/Traits/Woo_Product_Comparable.php:557, ../includes/Traits/Woo_Product_Comparable.php:648, ../includes/Traits/Woo_Product_Comparable.php:717, ../includes/MegaMenu/Controls/Style_Controls.php:251, ../includes/Template/Betterdocs-Category-Box/Layout_Default.php:4, ../includes/Template/Betterdocs-Category-Grid/Layout_Default.php:4, ../includes/Template/Content-Ticker/default.php:4, ../includes/Template/Eicon-Woocommerce/default.php:3, ../includes/Template/Post-Grid/default.php:6, ../includes/Template/Post-Timeline/default.php:4, ../includes/Theme_Builder/Core/Post_Type.php:437
 msgid "Default"
 msgstr ""
 
@@ -4730,7 +4746,7 @@ msgstr ""
 msgid "Separate several categories with commas."
 msgstr ""
 
-#: ../includes/Elements/Event_Calendar.php:321, ../includes/Elements/Woo_Product_List.php:575, ../includes/Traits/Login_Registration.php:3588, ../includes/Theme_Builder/Admin/Admin.php:653
+#: ../includes/Elements/Event_Calendar.php:321, ../includes/Elements/Woo_Product_List.php:575, ../includes/Traits/Login_Registration.php:3585, ../includes/Theme_Builder/Admin/Admin.php:653
 msgid "Status"
 msgstr ""
 
@@ -6971,7 +6987,7 @@ msgstr ""
 msgid "Honeypot"
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:268, ../includes/Elements/Login_Register.php:7132, ../includes/Traits/Login_Registration.php:3209
+#: ../includes/Elements/Login_Register.php:268, ../includes/Elements/Login_Register.php:7132, ../includes/Traits/Login_Registration.php:3206
 msgid "Phone"
 msgstr ""
 
@@ -7475,7 +7491,7 @@ msgstr ""
 
 #. translators: %s: Site Name
 #. translators: %s: site name
-#: ../includes/Elements/Login_Register.php:1895, ../includes/Traits/Login_Registration.php:2568
+#: ../includes/Elements/Login_Register.php:1895, ../includes/Traits/Login_Registration.php:2565
 msgid "Your verification code for %s"
 msgstr ""
 
@@ -7483,11 +7499,11 @@ msgstr ""
 msgid "Hello,"
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:1899, ../includes/Traits/Login_Registration.php:2576
+#: ../includes/Elements/Login_Register.php:1899, ../includes/Traits/Login_Registration.php:2573
 msgid "Your one-time verification code is: [otp_code]"
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:1900, ../includes/Traits/Login_Registration.php:2578
+#: ../includes/Elements/Login_Register.php:1900, ../includes/Traits/Login_Registration.php:2575
 msgid "This code will expire in [otp_expiry] minutes."
 msgstr ""
 
@@ -7681,7 +7697,7 @@ msgstr ""
 msgid "Eg. Email is missing or Invalid"
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:2309, ../includes/Traits/Login_Registration.php:824
+#: ../includes/Elements/Login_Register.php:2309, ../includes/Traits/Login_Registration.php:825
 msgid "Email is missing or Invalid"
 msgstr ""
 
@@ -7693,7 +7709,7 @@ msgstr ""
 msgid "Eg. Invalid email provided or the email already registered."
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:2319, ../includes/Traits/Login_Registration.php:821
+#: ../includes/Elements/Login_Register.php:2319, ../includes/Traits/Login_Registration.php:822
 msgid "Invalid email provided or the email already registered."
 msgstr ""
 
@@ -7717,11 +7733,11 @@ msgstr ""
 msgid "Eg. Your username is already registered."
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:2339, ../includes/Traits/Login_Registration.php:843
+#: ../includes/Elements/Login_Register.php:2339, ../includes/Traits/Login_Registration.php:844
 msgid "Invalid username provided or the username already registered."
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:2345, ../includes/Traits/Login_Registration.php:375
+#: ../includes/Elements/Login_Register.php:2345, ../includes/Traits/Login_Registration.php:376
 msgid "Invalid Password"
 msgstr ""
 
@@ -7753,7 +7769,7 @@ msgstr ""
 msgid "Eg. Email did not match"
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:2370, ../includes/Traits/Login_Registration.php:833, ../includes/Traits/Login_Registration.php:831
+#: ../includes/Elements/Login_Register.php:2370, ../includes/Traits/Login_Registration.php:834, ../includes/Traits/Login_Registration.php:832
 msgid "Your confirmed email did not match"
 msgstr ""
 
@@ -7765,7 +7781,7 @@ msgstr ""
 msgid "Eg. You are already logged in"
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:2381, ../includes/Traits/Login_Registration.php:299, ../includes/Traits/Login_Registration.php:1388, ../includes/Traits/Login_Registration.php:1586
+#: ../includes/Elements/Login_Register.php:2381, ../includes/Traits/Login_Registration.php:300, ../includes/Traits/Login_Registration.php:1385, ../includes/Traits/Login_Registration.php:1583
 msgid "You are already logged in"
 msgstr ""
 
@@ -7789,7 +7805,7 @@ msgstr ""
 msgid "Eg. Cloudflare Turnstile Validation Failed"
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:2406, ../includes/Traits/Login_Registration.php:331, ../includes/Traits/Login_Registration.php:809, ../includes/Traits/Login_Registration.php:1360
+#: ../includes/Elements/Login_Register.php:2406, ../includes/Traits/Login_Registration.php:332, ../includes/Traits/Login_Registration.php:810, ../includes/Traits/Login_Registration.php:1357
 msgid "You did not pass Cloudflare Turnstile challenge."
 msgstr ""
 
@@ -7813,7 +7829,7 @@ msgstr ""
 msgid "Eg. You must accept the Terms & Conditions"
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:2431, ../includes/Traits/Login_Registration.php:794
+#: ../includes/Elements/Login_Register.php:2431, ../includes/Traits/Login_Registration.php:795
 msgid "You did not accept the Terms and Conditions. Please accept it and try again."
 msgstr ""
 
@@ -7825,7 +7841,7 @@ msgstr ""
 msgid "Eg. Something went wrong"
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:2442, ../includes/Traits/Login_Registration.php:379
+#: ../includes/Elements/Login_Register.php:2442, ../includes/Traits/Login_Registration.php:380
 msgid "Something went wrong!"
 msgstr ""
 
@@ -7837,7 +7853,7 @@ msgstr ""
 msgid "Eg. You are not allowed to login from here."
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:2453, ../includes/Traits/Login_Registration.php:398
+#: ../includes/Elements/Login_Register.php:2453, ../includes/Traits/Login_Registration.php:399
 msgid "You are not allowed to login from here."
 msgstr ""
 
@@ -7845,7 +7861,7 @@ msgstr ""
 msgid "Phone number is missing"
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:2471, ../includes/Elements/Login_Register.php:2474, ../includes/Elements/Login_Register.php:2475, ../includes/Traits/Login_Registration.php:814
+#: ../includes/Elements/Login_Register.php:2471, ../includes/Elements/Login_Register.php:2474, ../includes/Elements/Login_Register.php:2475, ../includes/Traits/Login_Registration.php:815
 msgid "Invalid phone number provided"
 msgstr ""
 
@@ -7893,7 +7909,7 @@ msgstr ""
 msgid "Successful Password Reset"
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:2512, ../includes/Traits/Login_Registration.php:1644
+#: ../includes/Elements/Login_Register.php:2512, ../includes/Traits/Login_Registration.php:1641
 msgid "Your password has been reset."
 msgstr ""
 
@@ -8135,7 +8151,7 @@ msgstr ""
 msgid "Enter Reset Link Text"
 msgstr ""
 
-#: ../includes/Elements/Login_Register.php:3315, ../includes/Elements/Login_Register.php:7783, ../includes/Traits/Login_Registration.php:2213, ../includes/Traits/Login_Registration.php:2356
+#: ../includes/Elements/Login_Register.php:3315, ../includes/Elements/Login_Register.php:7783, ../includes/Traits/Login_Registration.php:2210, ../includes/Traits/Login_Registration.php:2353
 msgid "Click here to reset your password"
 msgstr ""
 
@@ -13633,19 +13649,19 @@ msgstr ""
 msgid "I Want To Pay Full Price"
 msgstr ""
 
-#: ../includes/Traits/Ajax_Handler.php:156, ../includes/Traits/Ajax_Handler.php:1310, ../includes/Traits/Login_Registration.php:266, ../includes/Traits/Login_Registration.php:581, ../includes/Traits/Login_Registration.php:1326, ../includes/Traits/Login_Registration.php:1537
+#: ../includes/Traits/Ajax_Handler.php:156, ../includes/Traits/Ajax_Handler.php:1310, ../includes/Traits/Login_Registration.php:267, ../includes/Traits/Login_Registration.php:582, ../includes/Traits/Login_Registration.php:1323, ../includes/Traits/Login_Registration.php:1534
 msgid "Insecure form submitted without security token"
 msgstr ""
 
-#: ../includes/Traits/Ajax_Handler.php:165, ../includes/Traits/Ajax_Handler.php:1319, ../includes/Traits/Login_Registration.php:275, ../includes/Traits/Login_Registration.php:588, ../includes/Traits/Login_Registration.php:1335, ../includes/Traits/Login_Registration.php:1553, ../includes/Traits/Woo_Product_Comparable.php:2218
+#: ../includes/Traits/Ajax_Handler.php:165, ../includes/Traits/Ajax_Handler.php:1319, ../includes/Traits/Login_Registration.php:276, ../includes/Traits/Login_Registration.php:589, ../includes/Traits/Login_Registration.php:1332, ../includes/Traits/Login_Registration.php:1550, ../includes/Traits/Woo_Product_Comparable.php:2218
 msgid "Security token did not match"
 msgstr ""
 
-#: ../includes/Traits/Ajax_Handler.php:176, ../includes/Traits/Ajax_Handler.php:740, ../includes/Traits/Ajax_Handler.php:1034, ../includes/Traits/Ajax_Handler.php:1330, ../includes/Traits/Login_Registration.php:245, ../includes/Traits/Login_Registration.php:604, ../includes/Traits/Login_Registration.php:1305, ../includes/Traits/Login_Registration.php:1510, ../includes/Traits/Woo_Product_Comparable.php:2176
+#: ../includes/Traits/Ajax_Handler.php:176, ../includes/Traits/Ajax_Handler.php:740, ../includes/Traits/Ajax_Handler.php:1034, ../includes/Traits/Ajax_Handler.php:1330, ../includes/Traits/Login_Registration.php:246, ../includes/Traits/Login_Registration.php:605, ../includes/Traits/Login_Registration.php:1302, ../includes/Traits/Login_Registration.php:1507, ../includes/Traits/Woo_Product_Comparable.php:2176
 msgid "Page ID is missing"
 msgstr ""
 
-#: ../includes/Traits/Ajax_Handler.php:187, ../includes/Traits/Ajax_Handler.php:747, ../includes/Traits/Ajax_Handler.php:1041, ../includes/Traits/Ajax_Handler.php:1341, ../includes/Traits/Facebook_Feed.php:41, ../includes/Traits/Login_Registration.php:252, ../includes/Traits/Login_Registration.php:609, ../includes/Traits/Login_Registration.php:1312, ../includes/Traits/Login_Registration.php:1517, ../includes/Traits/Woo_Product_Comparable.php:2181
+#: ../includes/Traits/Ajax_Handler.php:187, ../includes/Traits/Ajax_Handler.php:747, ../includes/Traits/Ajax_Handler.php:1041, ../includes/Traits/Ajax_Handler.php:1341, ../includes/Traits/Facebook_Feed.php:41, ../includes/Traits/Login_Registration.php:253, ../includes/Traits/Login_Registration.php:610, ../includes/Traits/Login_Registration.php:1309, ../includes/Traits/Login_Registration.php:1514, ../includes/Traits/Woo_Product_Comparable.php:2181
 msgid "Widget ID is missing"
 msgstr ""
 
@@ -14066,301 +14082,297 @@ msgstr ""
 msgid "You are not allowed to clear this cache."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:121
+#: ../includes/Traits/Login_Registration.php:122
 msgid "Invalid logout request."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:157
+#: ../includes/Traits/Login_Registration.php:158
 msgid "<strong>Error:</strong> Your registration is not complete. Please verify the one-time code sent to your email before logging in."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:288, ../includes/Traits/Login_Registration.php:628, ../includes/Traits/Login_Registration.php:1349, ../includes/Traits/Login_Registration.php:1573
+#: ../includes/Traits/Login_Registration.php:289, ../includes/Traits/Login_Registration.php:629, ../includes/Traits/Login_Registration.php:1346, ../includes/Traits/Login_Registration.php:1570
 msgid "Invalid form submission."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:319, ../includes/Traits/Login_Registration.php:803, ../includes/Traits/Login_Registration.php:1377
+#: ../includes/Traits/Login_Registration.php:320, ../includes/Traits/Login_Registration.php:804, ../includes/Traits/Login_Registration.php:1374
 msgid "You did not pass recaptcha challenge."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:421, ../includes/Traits/Login_Registration.php:491
+#: ../includes/Traits/Login_Registration.php:422, ../includes/Traits/Login_Registration.php:492
 msgid "No email is associated with this account."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:457
+#: ../includes/Traits/Login_Registration.php:458
 msgid "Please complete your email verification to proceed."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:525, ../includes/Traits/Login_Registration.php:1107
+#: ../includes/Traits/Login_Registration.php:526, ../includes/Traits/Login_Registration.php:1108
 msgid "A verification code has been sent to your email."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:549, ../includes/Traits/Login_Registration.php:3012
+#: ../includes/Traits/Login_Registration.php:550, ../includes/Traits/Login_Registration.php:3009
 msgid "You are logged in successfully"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:372
+#: ../includes/Traits/Login_Registration.php:373
 msgid "Invalid Username. Please check your username or try again with your email."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:370
+#: ../includes/Traits/Login_Registration.php:371
 msgid "Invalid Email. Please check your email or try again with your username."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:601
+#: ../includes/Traits/Login_Registration.php:602
 msgid "You have to publish the page first."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:639
+#: ../includes/Traits/Login_Registration.php:640
 msgid "You are already logged in."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:660
+#: ../includes/Traits/Login_Registration.php:661
 msgid "Registration is closed on this site"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:692
+#: ../includes/Traits/Login_Registration.php:693
 msgid "Phone number is required"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:700
+#: ../includes/Traits/Login_Registration.php:701
 msgid "Sorry, you are not allowed to submit this form!"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:711
-msgid "Sorry, this file could not be uploaded. Please try again."
-msgstr ""
-
-#: ../includes/Traits/Login_Registration.php:731, ../includes/Traits/Login_Registration.php:759
+#: ../includes/Traits/Login_Registration.php:732, ../includes/Traits/Login_Registration.php:760
 msgid "Sorry, you are not allowed to upload this file type."
 msgstr ""
 
 #. translators: %s is the maximum file size
-#: ../includes/Traits/Login_Registration.php:744
+#: ../includes/Traits/Login_Registration.php:745
 msgid "File size exceeded. Maximum size is %sMB"
 msgstr ""
 
 #. translators: %d is the maximum length of the filename
-#: ../includes/Traits/Login_Registration.php:753
+#: ../includes/Traits/Login_Registration.php:754
 msgid "Filename length exceeded. Maximum length is %d"
 msgstr ""
 
 #. translators: %s is the field label
-#: ../includes/Traits/Login_Registration.php:773
+#: ../includes/Traits/Login_Registration.php:774
 msgid "%s can not contain HTML tags"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:841
+#: ../includes/Traits/Login_Registration.php:842
 msgid "Invalid username provided."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:865
+#: ../includes/Traits/Login_Registration.php:866
 msgid "The confirmed password did not match."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:1017
+#: ../includes/Traits/Login_Registration.php:1018
 msgid "Too many verification requests. Please wait a few minutes and try again."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:1060, ../includes/Traits/Login_Registration.php:1175, ../includes/Traits/Login_Registration.php:2918
+#: ../includes/Traits/Login_Registration.php:1061, ../includes/Traits/Login_Registration.php:1172, ../includes/Traits/Login_Registration.php:2915
 msgid "Sorry, something went wrong. User could not be registered."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:1216, ../includes/Traits/Login_Registration.php:2948
+#: ../includes/Traits/Login_Registration.php:1213, ../includes/Traits/Login_Registration.php:2945
 msgid "Your registration completed successfully."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:1226
+#: ../includes/Traits/Login_Registration.php:1223
 msgid "Your registration is complete. Your account is pending administrator approval."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:1401, ../includes/Traits/Login_Registration.php:1464
+#: ../includes/Traits/Login_Registration.php:1398, ../includes/Traits/Login_Registration.php:1461
 msgid "There is no account with that username or email address."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:1608, ../includes/Traits/Login_Registration.php:1604
+#: ../includes/Traits/Login_Registration.php:1605, ../includes/Traits/Login_Registration.php:1601
 msgid "The password cannot be a space or all spaces."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:1613
+#: ../includes/Traits/Login_Registration.php:1610
 msgid "The password cannot be empty."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:1618
+#: ../includes/Traits/Login_Registration.php:1615
 msgid "The passwords do not match."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:1628
+#: ../includes/Traits/Login_Registration.php:1625
 msgid "Invalid user name found!"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2422
+#: ../includes/Traits/Login_Registration.php:2419
 msgid "Logout"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2537, ../includes/Traits/Login_Registration.php:2605
+#: ../includes/Traits/Login_Registration.php:2534, ../includes/Traits/Login_Registration.php:2602
 msgid "Verify your email"
 msgstr ""
 
 #. translators: %s: Absolute URL to the verification screen.
-#: ../includes/Traits/Login_Registration.php:2611, ../includes/Traits/Login_Registration.php:2601
+#: ../includes/Traits/Login_Registration.php:2608, ../includes/Traits/Login_Registration.php:2598
 msgid "Direct access to the verification screen: %s"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2730, ../includes/Traits/Login_Registration.php:2802
+#: ../includes/Traits/Login_Registration.php:2727, ../includes/Traits/Login_Registration.php:2799
 msgid "We could not send the verification email. Please try again later."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2766
+#: ../includes/Traits/Login_Registration.php:2763
 msgid "Invalid OTP session."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2771
+#: ../includes/Traits/Login_Registration.php:2768
 msgid "Your verification session has expired. Please start over."
 msgstr ""
 
 #. translators: %d seconds remaining
-#: ../includes/Traits/Login_Registration.php:2779
+#: ../includes/Traits/Login_Registration.php:2776
 msgid "Please wait %d seconds before requesting a new code."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2788, ../includes/Traits/Login_Registration.php:2849
+#: ../includes/Traits/Login_Registration.php:2785, ../includes/Traits/Login_Registration.php:2846
 msgid "Widget settings could not be loaded."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2806
+#: ../includes/Traits/Login_Registration.php:2803
 msgid "A new verification code has been sent."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2821
+#: ../includes/Traits/Login_Registration.php:2818
 msgid "Please enter the verification code."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2826
+#: ../includes/Traits/Login_Registration.php:2823
 msgid "Your verification code has expired. Please request a new one."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2831
+#: ../includes/Traits/Login_Registration.php:2828
 msgid "Too many invalid attempts. Please request a new code."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2839
+#: ../includes/Traits/Login_Registration.php:2836
 msgid "Invalid verification code. Please try again."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2906
+#: ../includes/Traits/Login_Registration.php:2903
 msgid "Stored registration data is incomplete."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2888
+#: ../includes/Traits/Login_Registration.php:2885
 msgid "The pending user no longer exists."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2987
+#: ../includes/Traits/Login_Registration.php:2984
 msgid "Stored login data is incomplete."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:2992
+#: ../includes/Traits/Login_Registration.php:2989
 msgid "User no longer exists."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3048
+#: ../includes/Traits/Login_Registration.php:3045
 msgid "Email verification pending — this user has not completed OTP verification."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3204
+#: ../includes/Traits/Login_Registration.php:3201
 msgid "EA Login | Register Form"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3212
+#: ../includes/Traits/Login_Registration.php:3209
 msgid "Please enter your phone number."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3240
+#: ../includes/Traits/Login_Registration.php:3237
 msgid "Above, input the ID of the attachment."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3561
+#: ../includes/Traits/Login_Registration.php:3558
 msgid "Your account is awaiting administrator approval."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3568
+#: ../includes/Traits/Login_Registration.php:3565
 msgid "Your registration request has been rejected. Please contact the site administrator."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3611, ../includes/Traits/Login_Registration.php:3971, ../includes/Theme_Builder/Admin/Templates_List_Table.php:465
+#: ../includes/Traits/Login_Registration.php:3608, ../includes/Traits/Login_Registration.php:3968, ../includes/Theme_Builder/Admin/Templates_List_Table.php:465
 msgid "Pending"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3617, ../includes/Traits/Login_Registration.php:3676, ../includes/Traits/Login_Registration.php:3973
+#: ../includes/Traits/Login_Registration.php:3614, ../includes/Traits/Login_Registration.php:3673, ../includes/Traits/Login_Registration.php:3970
 msgid "Rejected"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3623, ../includes/Traits/Login_Registration.php:3690, ../includes/Traits/Login_Registration.php:3972
+#: ../includes/Traits/Login_Registration.php:3620, ../includes/Traits/Login_Registration.php:3687, ../includes/Traits/Login_Registration.php:3969
 msgid "Approved"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3632
+#: ../includes/Traits/Login_Registration.php:3629
 msgid "Not applicable"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3653
+#: ../includes/Traits/Login_Registration.php:3650
 msgid "Account Status"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3695
+#: ../includes/Traits/Login_Registration.php:3692
 msgid "Not applicable — this account did not go through admin approval."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3681, ../includes/Traits/Login_Registration.php:3662
+#: ../includes/Traits/Login_Registration.php:3678, ../includes/Traits/Login_Registration.php:3659
 msgid "Approve"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3685, ../includes/Traits/Login_Registration.php:3671
+#: ../includes/Traits/Login_Registration.php:3682, ../includes/Traits/Login_Registration.php:3668
 msgid "Delete"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3686, ../includes/Traits/Login_Registration.php:3672
+#: ../includes/Traits/Login_Registration.php:3683, ../includes/Traits/Login_Registration.php:3669
 msgid "Permanently delete this user? This cannot be undone."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3657
+#: ../includes/Traits/Login_Registration.php:3654
 msgid "Pending Approval"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3666
+#: ../includes/Traits/Login_Registration.php:3663
 msgid "Reject"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3667
+#: ../includes/Traits/Login_Registration.php:3664
 msgid "Reject this user? They will be marked as rejected and unable to log in."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3743, ../includes/Traits/Login_Registration.php:3847
+#: ../includes/Traits/Login_Registration.php:3740, ../includes/Traits/Login_Registration.php:3844
 msgid "Your account has been approved"
 msgstr ""
 
 #. translators: %s: user display name
-#: ../includes/Traits/Login_Registration.php:3745, ../includes/Traits/Login_Registration.php:3850
+#: ../includes/Traits/Login_Registration.php:3742, ../includes/Traits/Login_Registration.php:3847
 msgid "Hello %s, your account has been approved. You can now log in."
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3776
+#: ../includes/Traits/Login_Registration.php:3773
 msgid "EA: Approve"
 msgstr ""
 
-#: ../includes/Traits/Login_Registration.php:3777
+#: ../includes/Traits/Login_Registration.php:3774
 msgid "EA: Reject"
 msgstr ""
 
 #. translators: %d: number of approved users
-#: ../includes/Traits/Login_Registration.php:3918
+#: ../includes/Traits/Login_Registration.php:3915
 msgid "%d user approved."
 msgid_plural "%d users approved."
 msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of rejected users
-#: ../includes/Traits/Login_Registration.php:3929
+#: ../includes/Traits/Login_Registration.php:3926
 msgid "%d user rejected."
 msgid_plural "%d users rejected."
 msgstr[0] ""
