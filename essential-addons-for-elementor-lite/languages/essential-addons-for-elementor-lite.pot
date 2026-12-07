@@ -283,245 +283,249 @@ msgstr ""
 msgid "File not found."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:448
+#: ../includes/Classes/ThinkRank_Promotion.php:458
 msgid "Skip"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:449, ../includes/Classes/ThinkRank_Promotion.php:885, ../includes/Classes/ThinkRank_Promotion.php:955, ../includes/Classes/ThinkRank_Promotion.php:1124
-msgid "Never show me again"
+#: ../includes/Classes/ThinkRank_Promotion.php:459, ../includes/Traits/Admin.php:1978
+msgid "Never show again"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:518
-msgid "Get found on Google & AI answers - and load fast"
+#: ../includes/Classes/ThinkRank_Promotion.php:514
+msgid "Install ThinkRank & xSpeed: get found on Google & AI answers, and load fast"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:519
-msgid "Let AI handle titles, meta, schema & sitemaps, while smart caching and asset optimization keep every page quick. Free with ThinkRank & xSpeed."
+#: ../includes/Classes/ThinkRank_Promotion.php:515
+msgid "Two free plugins from WPDeveloper, the makers of Essential Addons. ThinkRank uses AI for titles, meta, schema & sitemaps; xSpeed adds caching and asset optimization."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:520
-msgid "Enable SEO & Speed"
+#: ../includes/Classes/ThinkRank_Promotion.php:516, ../includes/Classes/WPDeveloper_Setup_Wizard.php:374
+msgid "Install ThinkRank & xSpeed"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:521
-msgid "Enabling SEO & Speed…"
+#: ../includes/Classes/ThinkRank_Promotion.php:517
+msgid "Installing ThinkRank & xSpeed…"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:522, ../includes/Classes/ThinkRank_Promotion.php:537
-msgid "Enabled! Opening SEO Tool…"
+#: ../includes/Classes/ThinkRank_Promotion.php:518, ../includes/Classes/ThinkRank_Promotion.php:533
+msgid "Installed! Opening ThinkRank…"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:533
-msgid "Get found on Google & AI answers - configure your SEO"
+#: ../includes/Classes/ThinkRank_Promotion.php:529
+msgid "Install ThinkRank: get found on Google & AI answers"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:534
-msgid "Let AI handle titles, meta, schema, LLM answers & sitemaps so every page ranks. Free with ThinkRank."
+#: ../includes/Classes/ThinkRank_Promotion.php:530
+msgid "A free SEO plugin from WPDeveloper, the makers of Essential Addons. AI handles titles, meta, schema, LLM answers & sitemaps so every page ranks."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:535
-msgid "Enable SEO Tool"
+#: ../includes/Classes/ThinkRank_Promotion.php:531, ../includes/Classes/WPDeveloper_Setup_Wizard.php:404
+msgid "Install ThinkRank"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:536
-msgid "Enabling SEO Tool…"
+#: ../includes/Classes/ThinkRank_Promotion.php:532
+msgid "Installing ThinkRank…"
+msgstr ""
+
+#: ../includes/Classes/ThinkRank_Promotion.php:546
+msgid "Install xSpeed: speed up every page you build"
+msgstr ""
+
+#: ../includes/Classes/ThinkRank_Promotion.php:547
+msgid "A free performance plugin from WPDeveloper, the makers of Essential Addons. Smart caching, asset optimization & CDN lift Core Web Vitals without touching your design."
+msgstr ""
+
+#: ../includes/Classes/ThinkRank_Promotion.php:548, ../includes/Classes/WPDeveloper_Setup_Wizard.php:388
+msgid "Install xSpeed"
+msgstr ""
+
+#: ../includes/Classes/ThinkRank_Promotion.php:549, ../includes/Classes/ThinkRank_Promotion.php:795
+msgid "Installing xSpeed…"
 msgstr ""
 
 #: ../includes/Classes/ThinkRank_Promotion.php:550
-msgid "Speed up every page you build"
+msgid "Installed! Opening xSpeed…"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:551
-msgid "Smart caching, asset optimization & CDN keep your pages fast and lift Core Web Vitals - without touching your design. Free with xSpeed."
+#: ../includes/Classes/ThinkRank_Promotion.php:615, ../includes/Classes/ThinkRank_Promotion.php:621
+msgid "Could not install automatically. Try Plugins → Add New."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:552
-msgid "Enable xSpeed"
-msgstr ""
-
-#: ../includes/Classes/ThinkRank_Promotion.php:553, ../includes/Classes/ThinkRank_Promotion.php:798
-msgid "Enabling xSpeed…"
-msgstr ""
-
-#: ../includes/Classes/ThinkRank_Promotion.php:554
-msgid "Enabled! Opening xSpeed…"
-msgstr ""
-
-#: ../includes/Classes/ThinkRank_Promotion.php:618, ../includes/Classes/ThinkRank_Promotion.php:624
-msgid "Could not enable automatically. Try Plugins → Add New."
-msgstr ""
-
-#: ../includes/Classes/ThinkRank_Promotion.php:783
+#: ../includes/Classes/ThinkRank_Promotion.php:780
 msgid "Speed Check"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:788
+#: ../includes/Classes/ThinkRank_Promotion.php:785
 msgid "Improve your website speed"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:789
+#: ../includes/Classes/ThinkRank_Promotion.php:786
 msgid "AI finds what's slowing you down and fixes it."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:793
+#: ../includes/Classes/ThinkRank_Promotion.php:790
 msgid "Activates xSpeed Cache — already installed, free from WPDeveloper"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:794
+#: ../includes/Classes/ThinkRank_Promotion.php:791
 msgid "Installs xSpeed Cache — free, from WPDeveloper"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:795
+#: ../includes/Classes/ThinkRank_Promotion.php:792
 msgid "Trusted by 6M+ websites"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:796
+#: ../includes/Classes/ThinkRank_Promotion.php:793
 msgid "xSpeed caches your pages, trims unused CSS & JS and serves assets from a CDN, then shows what it saved."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:797
+#: ../includes/Classes/ThinkRank_Promotion.php:794
 msgid "Fix this now"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:799
+#: ../includes/Classes/ThinkRank_Promotion.php:796
 msgid "xSpeed is active"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:800
+#: ../includes/Classes/ThinkRank_Promotion.php:797
 msgid "Open xSpeed to see your cache status and what each optimization saved."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:801, ../includes/Classes/ThinkRank_Promotion.php:1044
+#: ../includes/Classes/ThinkRank_Promotion.php:798, ../includes/Classes/ThinkRank_Promotion.php:1041
 msgid "Open xSpeed"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:802, ../includes/Classes/ThinkRank_Promotion.php:822
+#: ../includes/Classes/ThinkRank_Promotion.php:799, ../includes/Classes/ThinkRank_Promotion.php:819
 msgid "Could not enable automatically. Please try from Plugins → Add New."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:812
+#: ../includes/Classes/ThinkRank_Promotion.php:809
 msgid "SEO Check"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:815
+#: ../includes/Classes/ThinkRank_Promotion.php:812
 msgid "Analyze your SEO with AI"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:816
+#: ../includes/Classes/ThinkRank_Promotion.php:813
 msgid "ThinkRank's AI reviews your titles, meta, schema and readability, then shows the quick wins. See how your pages score."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:817
+#: ../includes/Classes/ThinkRank_Promotion.php:814
 msgid "Analyze my SEO"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:818
+#: ../includes/Classes/ThinkRank_Promotion.php:815
 msgid "Analyzing… enabling ThinkRank"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:819
+#: ../includes/Classes/ThinkRank_Promotion.php:816
 msgid "ThinkRank is active"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:820
+#: ../includes/Classes/ThinkRank_Promotion.php:817
 msgid "Open ThinkRank to see your AI SEO score and page-by-page fixes."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:821
+#: ../includes/Classes/ThinkRank_Promotion.php:818
 msgid "Open ThinkRank"
 msgstr ""
 
+#: ../includes/Classes/ThinkRank_Promotion.php:882, ../includes/Classes/ThinkRank_Promotion.php:952, ../includes/Classes/ThinkRank_Promotion.php:1121
+msgid "Never show me again"
+msgstr ""
+
 #. translators: %s: number of unminified CSS and JS files found.
-#: ../includes/Classes/ThinkRank_Promotion.php:919
+#: ../includes/Classes/ThinkRank_Promotion.php:916
 msgid "%s unminified CSS and JS file"
 msgid_plural "%s unminified CSS and JS files"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:1001
+#: ../includes/Classes/ThinkRank_Promotion.php:998
 msgid "Page cache on"
 msgstr ""
 
 #. translators: %s: current time to first byte, e.g. "210ms".
-#: ../includes/Classes/ThinkRank_Promotion.php:1009
+#: ../includes/Classes/ThinkRank_Promotion.php:1006
 msgid "Page cache on — TTFB down to %s"
 msgstr ""
 
 #. translators: %s: number of images not yet in a modern format.
-#: ../includes/Classes/ThinkRank_Promotion.php:1018
+#: ../includes/Classes/ThinkRank_Promotion.php:1015
 msgid "%s image is still JPEG or PNG — the biggest win left."
 msgid_plural "%s images are still JPEG or PNG — the biggest win left."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:1026
+#: ../includes/Classes/ThinkRank_Promotion.php:1023
 msgid "Your images are already in a modern format — nothing big left to convert."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:1041
+#: ../includes/Classes/ThinkRank_Promotion.php:1038
 msgid "AI resizes on upload; existing images convert in the background."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:1043
+#: ../includes/Classes/ThinkRank_Promotion.php:1040
 msgid "Optimize images"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:1046
+#: ../includes/Classes/ThinkRank_Promotion.php:1043
 msgid "All xSpeed settings"
 msgstr ""
 
 #. translators: %s: time to first byte, e.g. "840ms".
-#: ../includes/Classes/ThinkRank_Promotion.php:1059
+#: ../includes/Classes/ThinkRank_Promotion.php:1056
 msgid "TTFB %s"
 msgstr ""
 
 #. translators: %s: how long ago the measurement was taken, e.g. "5 mins ago".
-#: ../includes/Classes/ThinkRank_Promotion.php:1064
+#: ../includes/Classes/ThinkRank_Promotion.php:1061
 msgid " · measured %s"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:1074
+#: ../includes/Classes/ThinkRank_Promotion.php:1071
 msgid "xSpeed is installed — caching is still off"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:1078
+#: ../includes/Classes/ThinkRank_Promotion.php:1075
 msgid "Setup takes a minute — AI picks the settings."
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:1079
+#: ../includes/Classes/ThinkRank_Promotion.php:1076
 msgid "Configure xSpeed"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:1081
+#: ../includes/Classes/ThinkRank_Promotion.php:1078
 msgid "Nothing is cached until setup finishes"
 msgstr ""
 
 #. translators: %s: a number of milliseconds.
-#: ../includes/Classes/ThinkRank_Promotion.php:1243
+#: ../includes/Classes/ThinkRank_Promotion.php:1240
 msgid "%sms"
 msgstr ""
 
 #. translators: %s: a number of seconds, to one decimal place.
-#: ../includes/Classes/ThinkRank_Promotion.php:1247
+#: ../includes/Classes/ThinkRank_Promotion.php:1244
 msgid "%ss"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:1260
+#: ../includes/Classes/ThinkRank_Promotion.php:1257
 msgid "just now"
 msgstr ""
 
 #. translators: %s: human-readable time difference, e.g. "5 mins".
 #. translators: %s is the time difference
-#: ../includes/Classes/ThinkRank_Promotion.php:1265, ../includes/Traits/Twitter_Feed.php:222
+#: ../includes/Classes/ThinkRank_Promotion.php:1262, ../includes/Traits/Twitter_Feed.php:222
 msgid "%s ago"
 msgstr ""
 
 #. translators: %s: name of the plugin currently handling the page cache.
-#: ../includes/Classes/ThinkRank_Promotion.php:1329
+#: ../includes/Classes/ThinkRank_Promotion.php:1326
 msgid "Page cache handled by %s"
 msgstr ""
 
-#: ../includes/Classes/ThinkRank_Promotion.php:1334
+#: ../includes/Classes/ThinkRank_Promotion.php:1331
 msgid "No page cache detected"
 msgstr ""
 
@@ -638,14 +642,14 @@ msgid "Built-in AI tools with MCP support"
 msgstr ""
 
 #: ../includes/Classes/WPDeveloper_Setup_Wizard.php:401
-msgid "Better SEO for Every Page You Build"
+msgid "Install ThinkRank: Better SEO for Every Page You Build"
 msgstr ""
 
 #: ../includes/Classes/WPDeveloper_Setup_Wizard.php:402
-msgid "Get found on Google and in AI answers, automatically."
+msgid "A free SEO plugin from WPDeveloper, the makers of Essential Addons. Get found on Google and in AI answers."
 msgstr ""
 
-#: ../includes/Classes/WPDeveloper_Setup_Wizard.php:403, ../includes/Classes/WPDeveloper_Setup_Wizard.php:404
+#: ../includes/Classes/WPDeveloper_Setup_Wizard.php:403
 msgid "Boost SEO"
 msgstr ""
 
@@ -654,39 +658,31 @@ msgid "Works with your existing setup, no redesign"
 msgstr ""
 
 #: ../includes/Classes/WPDeveloper_Setup_Wizard.php:385
-msgid "Speed Up Every Page You Build"
+msgid "Install xSpeed: Speed Up Every Page You Build"
 msgstr ""
 
 #: ../includes/Classes/WPDeveloper_Setup_Wizard.php:386
-msgid "Smart caching, asset optimization and CDN keep your pages fast and lift Core Web Vitals, automatically."
+msgid "A free performance plugin from WPDeveloper, the makers of Essential Addons. Smart caching, asset optimization and CDN lift Core Web Vitals."
 msgstr ""
 
 #: ../includes/Classes/WPDeveloper_Setup_Wizard.php:387
 msgid "Boost Speed"
 msgstr ""
 
-#: ../includes/Classes/WPDeveloper_Setup_Wizard.php:388
-msgid "Boost Performance"
-msgstr ""
-
 #: ../includes/Classes/WPDeveloper_Setup_Wizard.php:371
-msgid "Better SEO | Faster Performance"
+msgid "Install ThinkRank & xSpeed: Better SEO, Faster Performance"
 msgstr ""
 
 #: ../includes/Classes/WPDeveloper_Setup_Wizard.php:372
-msgid "Get found on Google and in AI answers, while keeping your site fast and optimized, automatically."
-msgstr ""
-
-#: ../includes/Classes/WPDeveloper_Setup_Wizard.php:374
-msgid "Boost SEO & Performance"
+msgid "Two free plugins from WPDeveloper, the makers of Essential Addons. ThinkRank gets you found on Google and in AI answers; xSpeed keeps your site fast."
 msgstr ""
 
 #: ../includes/Classes/WPDeveloper_Setup_Wizard.php:427
-msgid "Configuring…"
+msgid "Installing…"
 msgstr ""
 
 #: ../includes/Classes/WPDeveloper_Setup_Wizard.php:428
-msgid "Configured"
+msgid "Installed"
 msgstr ""
 
 #: ../includes/Classes/WPDeveloper_Setup_Wizard.php:429
@@ -13631,10 +13627,6 @@ msgstr ""
 
 #: ../includes/Traits/Admin.php:1974
 msgid "I need help"
-msgstr ""
-
-#: ../includes/Traits/Admin.php:1978
-msgid "Never show again"
 msgstr ""
 
 #: ../includes/Traits/Admin.php:2005
